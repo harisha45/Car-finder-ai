@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="AutoAdvisor AI is a premium AI car buying assistant for India." />
+  <title>AutoAdvisor AI - India's Smart Car Buying Assistant</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span>AA</span><b>AutoAdvisor AI<small>India's Smart Car Buying Assistant</small></b></a>
+    <nav><a href="#advisor">AI Advisor</a><a href="#cars">Cars</a><a href="#compare">Compare</a><a href="#costs">Costs</a><a href="#login">Sign in</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="heroMedia"></div>
+      <div class="heroText">
+        <p class="eyebrow">Premium AI automobile consultant</p>
+        <h1>Find Your Perfect Car in Minutes</h1>
+        <p>Compare petrol, diesel, hybrid and electric cars with AI-powered recommendations tailored to your budget, city, lifestyle and ownership priorities.</p>
+        <div class="actions"><a class="btn primary" href="#advisor">Start Finding My Car</a><a class="btn" href="#compare">Compare Cars</a><a class="btn muted" href="#cars">Browse Cars</a><a class="btn muted" href="#updates">Latest Launches</a></div>
+      </div>
+      <aside class="heroCards">
+        <article><span>Match confidence</span><strong id="heroScore">94%</strong><div class="gauge"><i></i></div></article>
+        <article><span>EV charging</span><strong>128 nearby</strong><small>Bangalore fast and AC stations</small></article>
+        <article><span>Latest launch</span><strong>Tata Curvv EV</strong><small>Range-first SUV coupe</small></article>
+      </aside>
+    </section>
+
+    <section class="section dashboard">
+      <div class="sectionHead"><p class="eyebrow">Dashboard</p><h2>Good Morning, Harisha</h2><p>Current city: <b>Bangalore</b>. Your market pulse before test drives.</p></div>
+      <div class="metrics"><article><span>Fuel price</span><b>Petrol Rs 102.9/L</b><small>City estimate</small></article><article><span>Trending</span><b>Compact SUVs</b><small>Creta, Nexon, Elevate</small></article><article><span>Most compared</span><b>Creta vs Seltos</b><small>Family SUV shoppers</small></article><article><span>Upcoming</span><b>7 launches</b><small>Next 90 days</small></article></div>
+    </section>
+
+    <section class="section advisor" id="advisor">
+      <div class="advisorShell">
+        <div class="advisorIntro"><p class="eyebrow">AI recommendation wizard</p><h2>One intelligent question at a time.</h2><p>The engine scores budget match, fuel fit, city conditions, mileage, safety, comfort, performance, service cost, resale, reliability and EV charging access.</p><div class="progress"><span id="stepText">Step 1 of 14</span><i id="bar"></i></div></div>
+        <div class="wizard"><p id="kicker">Select City</p><h3 id="question">Where will you primarily drive?</h3><div class="options" id="options"></div><label class="slider" id="sliderBox">Custom budget <b id="budgetOut">18 lakh</b><input id="budget" type="range" min="5" max="75" value="18"></label><div class="wizardBtns"><button id="back" class="btn">Back</button><button id="next" class="btn primary">Next</button></div></div>
+      </div>
+      <div class="recommendations" id="recommendations"></div>
+    </section>
+
+    <section class="section" id="cars"><div class="sectionHead"><p class="eyebrow">Browse cars</p><h2>Curated Indian market shortlist</h2><p>Search by brand, fuel, body type, seats, mileage, safety or price.</p></div><div class="filters"><input id="search" placeholder="Search Tata, hybrid, SUV, 15 lakh..."/><select id="fuel"><option>All</option><option>Petrol</option><option>Diesel</option><option>Hybrid</option><option>Electric</option><option>CNG</option></select></div><div class="carGrid" id="carGrid"></div></section>
+
+    <section class="section" id="compare"><div class="sectionHead"><p class="eyebrow">Comparison tool</p><h2>Compare up to 5 cars</h2><p>Winner highlights update across value, mileage, safety, performance and ownership cost.</p></div><div class="chips" id="chips"></div><div class="tableWrap"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div><div class="summary" id="summary"></div></section>
+
+    <section class="section split" id="costs"><article class="calc"><p class="eyebrow">EMI calculator</p><h2>Estimate EMI</h2><label>Loan amount<input id="loan" type="range" min="500000" max="6000000" step="50000" value="1200000"></label><label>Interest<input id="rate" type="range" min="7" max="15" step="0.1" value="9.2"></label><label>Tenure<input id="years" type="range" min="1" max="7" value="5"></label><div class="result"><span>Monthly EMI</span><b id="emi">Rs 0</b><small id="emiMeta"></small></div></article><article class="calc"><p class="eyebrow">5 year ownership</p><h2>True cost view</h2><div id="bars"></div><div class="result"><span>Total cost</span><b id="totalCost">Rs 0</b><small id="kmCost"></small></div></article></section>
+
+    <section class="section education"><div class="sectionHead"><p class="eyebrow">Fuel education</p><h2>Pick the right powertrain</h2></div><div class="eduGrid" id="edu"></div></section>
+
+    <section class="section split" id="dealers"><article class="panel"><p class="eyebrow">Dealer locator</p><h2>Nearby dealers</h2><div id="dealersList"></div></article><article class="panel"><p class="eyebrow">AI chatbot</p><h2>Ask a car question</h2><div class="chat" id="chat"></div><form id="chatForm"><input id="chatInput" placeholder="Should I buy EV or hybrid?"/><button class="btn primary">Ask</button></form></article></section>
+
+    <section class="section updates" id="updates"><div class="sectionHead"><p class="eyebrow">Latest updates</p><h2>Launches, offers and recalls</h2></div><div class="timeline"><article><span>Launch</span><b>New electric SUVs arriving</b><small>Urban range and fast charging focus</small></article><article><span>Offers</span><b>Festive discounts on hatchbacks</b><small>Inventory-led city deals</small></article><article><span>Recall check</span><b>Verify VIN before delivery</b><small>Service campaigns tracked</small></article></div></section>
+
+    <section class="section login" id="login"><form><p class="eyebrow">Account access</p><h2>Save your shortlist</h2><div class="formGrid"><input placeholder="Name"><input placeholder="Phone number"><input placeholder="Email"><input type="password" placeholder="Password"><input type="password" placeholder="Confirm password"><select><option>Bangalore</option><option>Delhi</option><option>Mumbai</option><option>Hyderabad</option><option>Chennai</option><option>Pune</option><option>Kolkata</option></select></div><div class="checks"><label><input type="checkbox"> Allow GPS location</label><label><input type="checkbox" checked> Remember me</label></div><div class="actions"><button class="btn primary" type="button">Create Account</button><button class="btn" type="button">Google Login</button><button class="btn muted" type="button">OTP Login</button></div><small>Privacy Policy, Terms and Forgot Password flows are represented for product planning.</small></form></section>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
